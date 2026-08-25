@@ -1,0 +1,261 @@
+.profile-page {
+  padding: 32px 24px 60px;
+  max-width: 1126px;
+  margin: 0 auto;
+}
+
+.profile-info-card {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.profile-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-size: 26px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profile-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.profile-details p {
+  font-size: 14px;
+  color: var(--text-h);
+}
+
+.profile-details p span {
+  color: var(--text);
+  margin-right: 6px;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.order-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.order-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 20px;
+  background: var(--code-bg);
+  flex-wrap: wrap;
+}
+
+.order-id {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-h);
+}
+
+.order-status {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.order-date {
+  font-size: 13px;
+  color: var(--text);
+  margin-left: auto;
+}
+
+.order-items {
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.order-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.order-item-cover {
+  width: 40px;
+  height: 54px;
+  object-fit: cover;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.order-item-info {
+  font-size: 14px;
+  color: var(--text-h);
+}
+
+.order-item-info a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.order-item-info a:hover { text-decoration: underline; }
+
+.order-item-info p {
+  color: var(--text);
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+.order-total {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--text-h);
+}
+
+.order-footer {
+  padding: 12px 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .profile-page { padding: 20px 16px 40px; }
+  .profile-info-card { flex-direction: column; align-items: center; text-align: center; }
+  .order-header { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .order-date { margin-left: 0; }
+  .order-total { text-align: left; }
+}
+
+.order-item-unavailable {
+  opacity: 0.65;
+}
+
+.order-item-unavailable .order-item-cover {
+  filter: grayscale(1);
+}
+
+.order-item-unavailable-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #ef4444;
+  margin-top: 2px;
+}
+
+.order-unavailable-warning {
+  margin: 0 20px 12px;
+  padding: 10px 14px;
+  background: #fef3c7;
+  border: 1px solid #f59e0b;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #92400e;
+}
+
+.my-reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.my-review-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.my-review-book {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background: var(--code-bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.my-review-book-link {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.my-review-book-link:hover { text-decoration: underline; }
+
+.my-review-shop-link {
+  font-size: 12px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.my-review-shop-link:hover { color: var(--accent); }
+
+.my-review-body {
+  padding: 14px 20px;
+}
+
+.my-review-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.my-review-replies {
+  padding: 12px 20px;
+  border-top: 1px solid var(--border);
+  background: var(--code-bg);
+}
+
+.my-review-replies-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+.reply-card {
+  padding: 10px 12px;
+  background: var(--bg);
+  border-radius: 8px;
+  margin-bottom: 8px;
+  border: 1px solid var(--border);
+}
+
+.reply-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.reply-author {
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--text-h);
+}
+
+.reply-text {
+  font-size: 13px;
+  color: var(--text-h);
+  line-height: 1.5;
+}

@@ -1,0 +1,140 @@
+.forum-page {
+  padding: 32px 24px 60px;
+  max-width: 1126px;
+  margin: 0 auto;
+}
+
+.forum-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.forum-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  text-decoration: none;
+  color: inherit;
+  transition: background 0.15s, border-color 0.15s;
+  margin-bottom: 8px;
+}
+
+.forum-item:hover {
+  background: var(--accent-bg);
+  border-color: var(--accent-border);
+}
+
+.forum-item-cover {
+  width: 48px;
+  height: 64px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--code-bg);
+}
+
+.forum-item-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.forum-item-cover .book-cover-placeholder.small {
+  width: 100%;
+  height: 100%;
+}
+
+.forum-item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.forum-item-info h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-h);
+  margin-bottom: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.forum-item-author {
+  font-size: 13px;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.forum-item-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.forum-item-reviews {
+  font-size: 12px;
+  color: var(--text);
+}
+
+.forum-arrow {
+  color: var(--accent);
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.forum-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.forum-item-genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 4px 0;
+}
+
+.forum-item-unavailable {
+  font-size: 11px;
+  color: #991b1b;
+  background: #fee2e2;
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .forum-page { padding: 20px 16px 40px; }
+  .forum-item { padding: 12px; gap: 12px; }
+  .forum-item-info h3 { white-space: normal; }
+}
+
+.rating-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.rating-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px !important;
+}
+
+.rating-filter-btn span {
+  font-size: 11px;
+  color: inherit;
+  font-weight: 600;
+}
+
+.filter-btn-disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}

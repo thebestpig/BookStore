@@ -1,0 +1,89 @@
+.shop-page {
+  padding: 32px 24px 60px;
+  max-width: 1126px;
+  margin: 0 auto;
+}
+
+.shop-controls {
+  margin-bottom: 24px;
+}
+
+.filter-row {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+  min-width: 52px;
+}
+
+.genre-filters,
+.avail-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filter-btn {
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 13px;
+  font-family: var(--sans);
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+
+.filter-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.filter-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .shop-page { padding: 20px 16px 40px; }
+  .filter-row { flex-direction: column; align-items: flex-start; gap: 8px; }
+}
+
+.rating-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.rating-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px !important;
+}
+
+.rating-filter-btn span {
+  font-size: 11px;
+  color: inherit;
+  font-weight: 600;
+}
+
+.filter-btn-disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
